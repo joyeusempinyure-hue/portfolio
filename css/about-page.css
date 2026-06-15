@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f1f1f1;
+    padding: 40px 80px;
+    color: #000;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo img {
+    width: 120px;
+}
+
+#home {
+    border-right: 2px solid gray;
+    padding: 0 20px;
+    text-decoration: underline;
+}
+
+#about {
+    border-right: 2px solid gray;
+    padding: 0 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000;
+    font-size: 22px;
+    position: relative;
+}
+
+.menu a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 100%;
+    height: 3px;
+    background: #000;
+}
+
+.about-container {
+    display: flex;
+    gap: 70px;
+    align-items: flex-start;
+}
+
+.about-image img {
+    width: 550px;
+    height: 740px;
+    object-fit: cover;
+}
+
+.about-content {
+    max-width: 650px;
+}
+
+.intro {
+    margin-top: 40px;
+    margin-bottom: 70px;
+    line-height: 1.8;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.intro p {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.yellow {
+    color: #d6cf00;
+}
+
+.orange {
+    color: #f2a500;
+}
+
+.description {
+    font-size: 700x;
+    line-height: 1.3;
+}
+
+.description p {
+    margin-bottom: 40px;
+}
+
+
+.socials {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.socials a {
+    font-size: 40px;
+}
+
+.instagram {
+    color: #e1306c;
+}
+
+.facebook {
+    color: #1877f2;
+}
+
+.youtube {
+    color: red;
+}
+
+@media(max-width:1100px) {
+
+    body {
+        padding: 30px;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .description {
+        font-size: 20px;
+    }
+
+}
